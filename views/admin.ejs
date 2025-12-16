@@ -1,0 +1,21 @@
+
+    <!DOCTYPE html>
+    <html>
+      <head>
+        <title>Home</title>
+        <link rel="stylesheet" href="/stylesheets/admin.css">
+</head>
+<body>
+
+  <!-- include header -->
+  <%- include('partials/header', { userName: userName }) %>
+
+  <h5>Danh sách users</h5>
+  <ul>
+    <% data.forEach(user => { %>
+      <li><%= user.name %> - <%= user.age %> tuổi</li>
+    <% }) %>
+  </ul>
+
+</body>
+</html>

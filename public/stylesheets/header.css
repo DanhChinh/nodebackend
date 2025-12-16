@@ -1,0 +1,68 @@
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #007BFF; /* màu xanh chủ đạo */
+    color: #fff;
+    padding: 15px 20px;
+    border-radius: 5px;
+    flex-wrap: wrap; /* responsive cơ bản */
+}
+
+/* Logo */
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Menu */
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #FFD700; /* vàng khi hover */
+}
+
+/* Username */
+.navbar h1 {
+    font-size: 18px;
+    margin-left: 15px;
+}
+
+/* Logout / Login button */
+.logout-btn,
+.navbar a[href="/login"] {
+    display: inline-block;
+    margin-left: 15px;
+    padding: 5px 15px;
+    background-color: #dc3545; /* đỏ nổi bật */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.logout-btn:hover,
+.navbar a[href="/login"]:hover {
+    background-color: #c82333; /* đỏ đậm khi hover */
+}

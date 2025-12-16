@@ -1,0 +1,12 @@
+<nav class="navbar">
+    <h2 class="logo">MyApp</h2>
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/admin">admin</a></li>
+    </ul>
+
+    <% if (userName) { %>
+        <h1>Xin chào <%= userName %></h1>
+        <a href="/login/logout" class="logout-btn">Logout</a>
+    <% } %>
+</nav>
